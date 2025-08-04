@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Accessible & SEO-Friendly HTML Page</title>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#about" title="Learn about us">About</a></li>
+        <li><a href="#services" title="View our services">Services</a></li>
+        <li><a href="#contact" title="Get in touch with us">Contact</a></li>
+      </ul>
+    </nav>
+    <h1>Welcome to Our Accessible Web Page</h1>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We are committed to building web pages that are both user-friendly and accessible to everyone. Our mission is to create content that is optimized for both users and search engines.</p>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <ol>
+        <li>Website Management</li>
+        <li>Website Design</li>
+        <li>UX & UI Design</li>
+        <li>Training and Capacity Building</li>
+        <li>Hosting Services</li>
+      </ol>
+      <article>
+        <h3>Web Accessibility</h3>
+        <p>We audit and enhance websites to comply with WCAG and ADA standards, making the web more inclusive.</p>
+      </article>
+      <article>
+        <h3>SEO Optimization</h3>
+        <p>We help websites rank higher with ethical on-page and off-page SEO techniques.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form action="/submit" method="post" aria-label="Contact Form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="2" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mohamed Amin Hassan. All rights reserved.</p>
+  </footer>
+</body>
+</html>
